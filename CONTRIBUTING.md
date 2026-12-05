@@ -1,6 +1,6 @@
 # Payload requests
 
-This mirror is the official repository for [Payload Manager](https://github.com/itsPLK/ps5-payload-manager).
+This mirror is the official repository for [Payload Manager](https://github.com/haoict/ps5-payload-manager).
 It is kept small on purpose: payloads here are updated automatically and offered to every Payload Manager
 user, so each one has to be safe to install and keep up to date without anyone checking it by hand.
 
@@ -33,7 +33,7 @@ Please read the rules below before opening a request.
    `/data/pldmgr/` (installed payloads, settings, autoload list), `/data/ps5_autoloader/` or
    `/mnt/usb*/ps5_autoloader/`. Editing them directly can break or corrupt that data, or stop
    payloads from loading automatically. If your payload needs to work with Payload Manager, open an
-   issue in the [Payload Manager repository](https://github.com/itsPLK/ps5-payload-manager/issues)
+   issue in the [Payload Manager repository](https://github.com/haoict/ps5-payload-manager/issues)
    and ask for an API instead.
 10. **Useful on its own.** Helper services that only other homebrew uses aren't added, unless a
     payload in the mirror needs them. Their code can usually be built into the homebrew that needs it.
@@ -43,7 +43,7 @@ Payloads that were added before these rules were introduced may be exempt from s
 
 Even if a payload meets every rule, it may not be added. If it isn't, you can still offer it to
 Payload Manager users through your own repository: see
-[Custom Repositories](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
+[Custom Repositories](https://github.com/haoict/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md).
 Users can add it as a custom source.
 
 ## What to include in a request
