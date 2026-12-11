@@ -906,5 +906,9 @@
   "ps5upload_v13.0.20.elf": {
     "download_count": 6583,
     "deleted_at": "2026-12-04"
+  },
+  "kraken-mount_v0.4.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-11"
   }
 }
