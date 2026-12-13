@@ -5,15 +5,15 @@
     {
       "id": "kraken-mount",
       "name": "kraken-mount",
-      "filename": "kraken-mount_v0.4.5.elf",
-      "url": "https://github.com/haoict/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.4.5.elf",
+      "filename": "kraken-mount_v0.5.0.elf",
+      "url": "https://github.com/haoict/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.5.0.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
       "description": "Mount pfkg games from SSD without installation",
-      "last_update": "2026-12-10",
-      "version": "v0.4.5",
+      "last_update": "2026-12-13",
+      "version": "v0.5.0",
       "category": "Games",
-      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
       "icon_key": "2f3e6724de008b9a5db8d6ec44a976be35a30aa17cad7788a5e8a469f87f6a7e"
     },
     {
