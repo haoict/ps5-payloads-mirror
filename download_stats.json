@@ -922,5 +922,9 @@
   "kstuff-ng_v1.04.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-16"
+  },
+  "kraken-mount_v0.5.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-20"
   }
 }
