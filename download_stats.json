@@ -930,5 +930,9 @@
   "kraken-mount_v0.6.1.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-24"
+  },
+  "kraken-mount_v0.6.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
   }
 }
