@@ -7,8 +7,8 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **kraken-mount** | `v0.6.4` | Mount pfkg games from SSD without installation | `2026-12-27` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/haoict/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.4.elf) |
 | **kstuff-ng** | `v1.06` | Next-generation kstuff with FPKG support (FW 1.00-13.60) | `2026-12-26` | [Source](https://github.com/EchoStretch/kstuff-ng/releases) | [Download](https://github.com/haoict/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf) |
-| **kraken-mount** | `v0.6.3` | Mount pfkg games from SSD without installation | `2026-12-25` | [Source](https://github.com/quer3q/kraken-mount/releases) | [Download](https://github.com/haoict/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.3.elf) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
